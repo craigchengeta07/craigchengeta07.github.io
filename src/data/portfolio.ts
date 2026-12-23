@@ -94,9 +94,8 @@ export const portfolio: PortfolioData = {
   },
 
   // Fill in any real links you want displayed. Empty strings are omitted automatically.
-  // Email left blank until space in "craig chengeta@gmail.com" is confirmed.
   contact: {
-    email: '',
+    email: 'craigchengeta@gmail.com',
     linkedin: 'https://www.linkedin.com/in/craig-chengeta-3003a638b',
     github: 'https://github.com/craigchengeta07',
   },
